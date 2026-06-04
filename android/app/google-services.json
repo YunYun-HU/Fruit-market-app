@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208088574169",
+    "project_id": "shopset-6f8f3",
+    "storage_bucket": "shopset-6f8f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208088574169:android:82401a107f29dbdaffb6c8",
+        "android_client_info": {
+          "package_name": "com.example.shopping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXS8gOU6CanIzXDXA7LdnyNranA7MvFgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
